@@ -4570,5 +4570,77 @@ body #proof .auth-plate img.logo-knot-real[data-logo-optical]{width:112px!import
  #proof .ax-review-nav{margin-top:var(--size-1)!important}
  .ppt-deck #reserve [data-lead-social-secondary]{display:none!important}
 }
-</style></body>
+</style><style data-padding-system="v2">
+/* Padding system v2: one gutter, one card pad, one grid gap,
+   symmetric controls. Token vars only, final layer wins. */
+:root{--ax-gutter:var(--size-5);--ax-card-pad:var(--size-4);--ax-grid-gap:var(--size-3);--ax-section-block:var(--size-8)}
+section.blk{padding-inline:0!important}
+section.blk>.wrap,.ax-footer-inner{padding-inline:var(--ax-gutter)!important;box-sizing:border-box}
+#home [data-hero-copy],#home .hero-authority-bar{padding-inline:var(--ax-gutter)!important;box-sizing:border-box}
+.card,.auth-card,.ax-owner-card,.proj-panel,.code-panel,.result,.ax-footer-card,.ledger,.hl-fig{padding:var(--ax-card-pad)!important;box-sizing:border-box}
+.authority-grid,.auth-grid,.ax-owner-grid,.svc-grid,.ax-anchor-grid,.ax-footer-grid,.ax-multicol{gap:var(--ax-grid-gap)!important}
+.chips,.code-tabs,.proj-tabs,.svc-pills,.view-switch{gap:var(--size-2)!important}
+.eyebrow{margin:0 0 var(--size-2)!important}
+section.blk h2,footer.ax-footer h2{margin:0 0 var(--size-3)!important}
+.lede{margin:0 0 var(--size-4)!important}
+.btn-selector{padding:var(--size-2-5) var(--size-4)!important}
+.btn-cta{padding-inline:var(--size-5)!important}
+.chips .btn-selector,.chaos-btn{padding:var(--size-2) var(--size-3)!important}
+.code-tab,.svc-pill{padding:var(--size-2-5) var(--size-3)!important}
+input,select,textarea{padding:var(--size-3) var(--size-4)!important;box-sizing:border-box}
+#reserveForm label{margin-bottom:var(--size-2)!important}
+.book-row{gap:var(--size-3)!important}
+.q{margin:0 0 var(--size-2)!important}
+#process summary,.ax-faq summary{padding:var(--size-3-5) var(--size-4)!important}
+#process details p{margin:0!important;padding:var(--size-2) var(--size-4) var(--size-4)!important}
+.gal-strip{gap:var(--size-3)!important;padding:var(--size-1) 0 var(--size-3)!important}
+.ax-svc-overlay{padding:var(--size-5)!important}
+.review-rail{gap:var(--size-3)!important}
+@media(min-width:768px){
+ :root{--ax-gutter:var(--size-6);--ax-card-pad:var(--size-5);--ax-grid-gap:var(--size-4);--ax-section-block:var(--size-9)}
+ section.blk,footer.ax-footer{padding-block:var(--ax-section-block)!important}
+ section.blk>.wrap,.ax-footer-inner{max-width:1200px;margin-inline:auto}
+}
+@media(min-width:1024px){
+ :root{--ax-card-pad:var(--size-6);--ax-section-block:var(--size-10)}
+}
+body .ppt-deck #home{padding-inline:0!important}
+body .ppt-deck .card,body .ppt-deck .auth-card,body .ppt-deck .ax-owner-card,body .ppt-deck .proj-panel,body .ppt-deck .code-panel,body .ppt-deck .result,body .ppt-deck .ax-footer-card{padding:var(--ax-card-pad)!important}
+body .ppt-deck #process summary{padding:var(--size-3-5) var(--size-4)!important}
+@media(min-width:768px){
+ body .ppt-deck section.blk,body .ppt-deck footer.ax-footer{padding-block:var(--ax-section-block)!important;margin-top:0!important}
+ body .ppt-deck section.blk>.wrap,body .ppt-deck .ax-footer-inner{max-width:1248px!important;padding-block:0!important}
+}
+body .ppt-deck :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve,#contact) :is(.card,.auth-card,.ax-owner-card,.proj-panel,.code-panel,.result,.ax-footer-card,.ledger,.hl-fig){padding:var(--ax-card-pad)!important}
+body .ppt-deck #process .q summary{padding:var(--size-3-5) var(--size-4)!important}
+@media(min-width:768px){
+ body .ppt-deck :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve)>.wrap,body .ppt-deck #contact .ax-footer-inner{max-width:1248px!important;padding-block:0!important;margin-inline:auto!important}
+ body .ppt-deck :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve,#contact){padding-block:var(--ax-section-block)!important;margin-top:0!important}
+}
+body :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve,#contact) :is(.card.park-nested,.auth-card,.ax-owner-card,.proj-panel,.code-panel,.result,.ax-footer-card,.ledger,.hl-fig){padding:var(--ax-card-pad)!important}
+body #process #faq summary{padding:var(--size-3-5) var(--size-4)!important}
+@media(min-width:768px){
+ body :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve)>.wrap,body #contact .ax-footer-inner{max-width:1248px!important;padding-block:0!important;margin-inline:auto!important}
+ body :is(#proof,#owners,#services,#projects,#code,#planner,#process,#reserve,#contact){padding-block:var(--ax-section-block)!important;margin-top:0!important}
+}
+body :is(#proof,#code,#process) .card.park-nested.reveal{padding:var(--ax-card-pad)!important}
+body #code .btn-selector{padding:var(--size-2-5) var(--size-3)!important}
+body #reserve :is(input,select,textarea){padding:var(--size-3) var(--size-4)!important}
+.hdr-icon-btn,.ax-review-arrow,.handle,.del,.ax-dock-book,.menu-close{padding:0!important}
+body .ppt-deck :is(#code,#process) .card.park-nested.reveal{padding:var(--ax-card-pad)!important}
+body .ppt-deck #code .btn-selector,body .ppt-deck #code .btn-selector.is-active{padding:var(--size-2-5) var(--size-3)!important}
+body .ppt-deck #reserve :is(input,select,textarea){padding:var(--size-3) var(--size-4)!important}
+body .ppt-deck #code #experienceTool,body .ppt-deck #process #faq .card{padding:var(--ax-card-pad)!important}
+body .ppt-deck #code #experienceTool .btn-selector{padding:var(--size-2-5) var(--size-3)!important}
+body #process .wrap .card.park-nested.reveal{padding:var(--ax-card-pad)!important}
+.ax-back-top{padding:0!important}
+body #process [data-card].park-nested.reveal{padding:var(--ax-card-pad)!important}
+body #process #method .card,body #process #faq .card{padding:var(--ax-card-pad)!important}
+</style>
+<style data-white-repair-2="v1">@media(max-width:767px){
+ #proof .auth-grid{gap:var(--size-2)!important}
+ #proof .auth-card{gap:var(--size-1)!important}
+ #proof .review-head{margin:var(--size-1) 0!important}
+}
+@media(max-width:767px){body .ppt-deck #proof .auth-card{min-height:calc(var(--size-14) + var(--size-5))!important;padding:var(--size-2) var(--size-3)!important}}</style></body>
 </html>
