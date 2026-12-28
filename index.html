@@ -5147,5 +5147,71 @@ html body .ppt-deck #reserve .ax-lead-tags,html body .ppt-deck #reserve .ax-lead
  html body .ppt-deck #planner .btn-selector{min-height:48px!important;line-height:1.15!important}
  html body #reserve label[for="svc"]{display:none!important}
 }
-@media(max-width:767px){html body .ppt-deck #planner .btn-selector{height:auto!important;min-height:52px!important;padding-block:8px!important}}</style><style data-picture-stroke="v1" data-reviews-min7="v1">@media(max-width:767px){.ppt-deck img,.ppt-deck figure{touch-action:pan-x pan-y;-webkit-user-drag:none}.ppt-deck .ax-review-dots{gap:2px}.ppt-deck .ax-review-dot{width:18px;min-width:18px}.ppt-deck .ax-review-dot.is-active::after{width:14px!important}}</style></body>
+@media(max-width:767px){html body .ppt-deck #planner .btn-selector{height:auto!important;min-height:52px!important;padding-block:8px!important}}</style><style data-picture-stroke="v1" data-reviews-min7="v1">@media(max-width:767px){.ppt-deck img,.ppt-deck figure{touch-action:pan-x pan-y;-webkit-user-drag:none}.ppt-deck .ax-review-dots{gap:2px}.ppt-deck .ax-review-dot{width:18px;min-width:18px}.ppt-deck .ax-review-dot.is-active::after{width:14px!important}}</style><style data-mobile-polish="v1">/* mobile polish v2 */
+@media(max-width:767px){
+ /* P0 wordmark: solid paired pill both themes, no white-on-cream, no dark leak band */
+ html body header[data-editorial-header] .header-logo{color:#24151D!important;-webkit-text-fill-color:#24151D!important;background:rgba(255,255,255,.92)!important;text-shadow:none!important;padding:0 12px!important;border:1px solid rgba(36,21,29,.14)!important;border-radius:999px!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+ html[data-theme="dark"] body header[data-editorial-header] .header-logo{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;background:rgba(23,20,18,.92)!important;border-color:rgba(255,255,255,.22)!important}
+ /* P1 WeddingWire arrow clear of wordmark */
+ html body #proof .auth-card .auth-verify{position:absolute!important;top:10px!important;right:10px!important;left:auto!important}
+ html body #proof [data-authority-platform="weddingwire"] .auth-plate img.logo-ww-real{width:112px!important;max-width:112px!important;flex-basis:112px!important}
+ /* P0 owners bio: card aligned to grid, no 41px offset slice */
+ html body .ppt-deck #owners .ax-owner-card{margin:0!important;transform:none!important;height:100%!important;max-height:100%!important}
+ html body .ppt-deck #owners .ax-owner-card img.ax-pic-owner{height:148px!important}
+ html body .ppt-deck #owners .ax-owner-card p{font-size:13.5px!important;line-height:1.45!important}
+ /* P0 services: photo button/label/img fill whole card; dark ink on light photos, white only candlelit */
+ html body #services .svc .svc-photo-btn,html body #services .svc .svc-photo-btn>.ax-btn-label{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:100%!important;display:block!important}
+ html body #services .svc img.ax-pic-service{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:100%!important;object-fit:cover!important}
+ html body #services .ax-svc-overlay{color:#24151D!important;text-shadow:0 1px 10px rgba(255,255,255,.9),0 0 22px rgba(255,255,255,.75)!important}
+ html body #services .ax-svc-overlay :is(h3,p){color:#24151D!important}
+ html body #services .svc:nth-child(3) .ax-svc-overlay,html body #services .svc:nth-child(3) .ax-svc-overlay :is(h3,p){color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 16px rgba(0,0,0,.8)!important}
+ /* P1 CTA text-shadow smudge off */
+ html body #services .svc-cta{text-shadow:none!important}
+ /* P0 fit result fully in view: compact questions + result */
+ html body .ppt-deck #code .wrap{gap:8px!important}
+ html body .ppt-deck #code .card{gap:6px!important;padding:12px!important}
+ html body .ppt-deck #code .card .q{font-size:14px!important;line-height:1.25!important;margin:0!important}
+ html body .ppt-deck #code .chips{gap:6px!important}
+ html body .ppt-deck #code .chips .btn-selector{min-height:42px!important;height:42px!important;padding-block:4px!important;font-size:13.5px!important}
+ html body .ppt-deck #code .result{margin-top:6px!important;padding:12px!important}
+ html body .ppt-deck #code .result .experienceOut,html body .ppt-deck #code .result p{font-size:13px!important;line-height:1.35!important;margin:4px 0 8px!important}
+ html body .ppt-deck #code .result .btn-cta{min-height:42px!important;height:42px!important}
+ /* P0 reserve: submit static in flow, everything fits, select descender room */
+ html body .ppt-deck #reserve .card{padding:12px 16px!important}
+ html body .ppt-deck #reserveForm{gap:6px!important}
+ html body .ppt-deck #reserveForm select,html body .ppt-deck #reserveForm input{line-height:1.45!important}
+ html body .ppt-deck #reserveForm>select#svc{height:48px!important;min-height:48px!important;padding-block:10px!important;font-size:15px!important}
+ html body .ppt-deck #reserveForm .book-row label{font-size:12.5px!important;line-height:1.25!important;margin-bottom:2px!important}
+ html body .ppt-deck #reserve .ax-lead-ranked label{font-size:13px!important}
+ html body .ppt-deck #reserve .ax-lead-tags{display:flex!important;flex-wrap:wrap!important;gap:6px!important;margin:4px 0!important;padding:0!important}
+ html body .ppt-deck #reserve .ax-lead-tags li{padding:4px 10px!important;font-size:13px!important;line-height:1.3!important}
+ html body .ppt-deck #reserve .ax-consent{font-size:12.5px!important;line-height:1.35!important}
+ html body .ppt-deck #reserveForm>p:has(>button[type="submit"]){position:static!important;margin:2px 0 0!important}
+ html body .ppt-deck #reserveForm button[type="submit"]{min-height:46px!important}
+}
+@media(max-width:767px){
+ html body .ppt-deck #code .card{gap:4px!important}
+ html body .ppt-deck #code .chips{gap:4px!important}
+ html body .ppt-deck #code .chips .btn-selector{min-height:40px!important;height:40px!important}
+ html body .ppt-deck #code .result{padding:10px 12px!important}
+ html body .ppt-deck #code .result .experienceOut{font-size:12.5px!important;line-height:1.3!important;margin:2px 0 6px!important}
+ html body .ppt-deck #code .result .btn-cta{min-height:40px!important;height:40px!important}
+ html body .ppt-deck #reserveForm{gap:4px!important}
+ html body .ppt-deck #reserveForm .book-row input,html body .ppt-deck #reserveForm .book-row select{height:44px!important;min-height:44px!important;padding-block:8px!important}
+ html body .ppt-deck #reserveForm .book-row label{white-space:nowrap!important;font-size:12px!important}
+ html body .ppt-deck #reserve .ax-lead-tags li{display:inline-flex!important;width:auto!important;flex:0 1 auto!important;align-items:center!important;gap:6px!important}
+ html body .ppt-deck #reserve .ax-consent{font-size:12px!important;line-height:1.3!important}
+ html body .ppt-deck #reserve .ax-steps{margin:0!important}
+}
+@media(max-width:767px){
+ html body .ppt-deck #reserve .wrap,html body .ppt-deck #code .wrap{padding-bottom:76px!important}
+ html body .ppt-deck #reserve .ax-lead-tags{flex-direction:row!important}
+}
+@media(max-width:767px){
+ html body.ppt-on .ppt-deck #reserve>.wrap,html body.ppt-on .ppt-deck #code>.wrap{padding-bottom:76px!important}
+ html body .ppt-deck #reserve .ax-lead-tags li{flex:1 1 44%!important;justify-content:center!important;font-size:12.5px!important;padding:3px 8px!important}
+ html body .ppt-deck #reserve .ax-consent{min-height:0!important}
+}
+@media(max-width:767px){html body .ppt-deck #code .chips .btn-selector{font-size:12.5px!important;padding-inline:8px!important}}
+</style></body>
 </html>
