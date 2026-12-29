@@ -5213,5 +5213,16 @@ html body .ppt-deck #reserve .ax-lead-tags,html body .ppt-deck #reserve .ax-lead
  html body .ppt-deck #reserve .ax-consent{min-height:0!important}
 }
 @media(max-width:767px){html body .ppt-deck #code .chips .btn-selector{font-size:12.5px!important;padding-inline:8px!important}}
+</style><style data-delta-0442-bleed-fix>
+/* Slide 06 dark left-edge bleed: solid deck/slide ground, isolated stacking, no adjacent-layer show-through */
+html,body,main,.ppt-deck{background:var(--bg)!important}
+.ppt-deck>.ppt-slide{background:var(--bg);isolation:isolate}
+html[data-theme="dark"] .ppt-deck,html[data-theme="dark"] .ppt-deck>.ppt-slide{background:#171412!important}
+.ppt-deck>.ppt-slide>.wrap{background:transparent;box-shadow:none}
+/* closed off-canvas layers fully removed: no shadow/blur edge bleed */
+.backdrop:not(.on),.menu-sheet:not(.open){display:none!important}
+body.dock-suppressed .bottom-bar{visibility:hidden!important}
+/* P2 ranked needs pill gap */
+#reserve .ax-lead-tags{gap:6px!important}
 </style></body>
 </html>
